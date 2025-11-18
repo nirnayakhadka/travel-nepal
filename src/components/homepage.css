@@ -1,0 +1,264 @@
+/* GLOBALS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.site-wrapper {
+  background: #f7f9fc;
+  color: #333;
+}
+
+/* HERO SECTION */
+.hero-section {
+  height: 80vh;
+  background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-overlay {
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero-icon {
+  width: 70px;
+  height: 70px;
+  margin-bottom: 15px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: 800;
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+.hero-buttons {
+  margin-top: 25px;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.primary-btn {
+  background: #ff6b00;
+  padding: 12px 30px;
+  border-radius: 30px;
+  color: white;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  background: #e95f00;
+  transform: scale(1.05);
+}
+
+.glass-btn {
+  backdrop-filter: blur(6px);
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: 2px solid white;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.glass-btn:hover {
+  background: rgba(255,255,255,0.2);
+  transform: scale(1.05);
+}
+
+/* SECTION BASE */
+.section-container {
+  padding: 80px 20px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 1.1rem;
+  opacity: 0.7;
+  margin-bottom: 40px;
+}
+
+/* CARD GRID */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.place-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0px 7px 30px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.place-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 10px 35px rgba(0,0,0,0.12);
+}
+
+.place-image-container {
+  position: relative;
+  height: 200px;
+}
+
+.place-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* LIKE BUTTON */
+.like-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: white;
+  padding: 8px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: none;
+}
+
+.heart-icon {
+  width: 20px;
+  height: 20px;
+  color: #666;
+  transition: 0.2s;
+}
+
+.heart-icon.liked {
+  fill: red;
+  color: red;
+  transform: scale(1.2);
+}
+
+/* RATING */
+.rating-badge {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: #ff6b00;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.rating-star {
+  width: 16px;
+  fill: white;
+}
+
+/* CARD CONTENT */
+.place-content {
+  padding: 18px;
+}
+
+.place-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.place-pin {
+  color: #ff6b00;
+}
+
+.place-desc {
+  font-size: 0.95rem;
+  color: #666;
+  margin: 10px 0;
+}
+
+.best-time {
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  opacity: 0.8;
+}
+
+.tag-container {
+  margin: 10px 0;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background: #e8f1ff;
+  padding: 5px 12px;
+  border-radius: 14px;
+  font-size: 0.75rem;
+  color: #2a6be4;
+}
+
+.explore-btn {
+  width: 100%;
+  background: linear-gradient(to right, #ff6b00, #ff2d00);
+  padding: 12px;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.explore-btn:hover {
+  transform: scale(1.03);
+}
+
+/* FOOTER */
+.footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
